@@ -1,0 +1,13 @@
+{
+  "rf_best_params": {
+    "clf__max_depth": null,
+    "clf__min_samples_split": 10,
+    "clf__n_estimators": 600
+  },
+  "rf_cv_auc": 0.896716890195151,
+  "svm_best_params": {
+    "clf__gamma": 0.0001623776739188721,
+    "clf__C": 61.584821106602604
+  },
+  "svm_cv_auc": 0.8986064659977704
+}
